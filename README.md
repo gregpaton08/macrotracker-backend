@@ -64,6 +64,15 @@ api_endpoint = "[https://xyz123.execute-api.us-east-1.amazonaws.com/analyze](htt
 
 Copy this URL and update the proxyURL property in the MacroTracker iOS codebase.
 
+## Tearing it down
+
+> [!CAUTION]
+> This will delete all persistent data (e.g. DynamoDB).
+
+```bash
+terraform destroy
+```
+
 ## Testing
 
 ### `curl`ing your new URL
